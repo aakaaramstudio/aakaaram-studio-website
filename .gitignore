@@ -1,0 +1,25 @@
+# Dependencies & build artifacts
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+dist_hostinger/
+*.zip
+
+# Local secrets & runtime locks
+.env
+.env.*
+!.env.example
+backend/config_outside_public/secrets.php
+backend/config_outside_public/secrets.local.php
+backend/database/.installed.lock
+
+# Uploaded user assets & test artifacts
+backend/storage/uploads/*
+!backend/storage/uploads/.htaccess
+tests/e2e/.tmp/
+test-results/
+playwright-report/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db

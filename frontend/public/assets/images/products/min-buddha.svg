@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="40%" r="68%">
+      <stop offset="0%" stop-color="#FDFBF7"/><stop offset="100%" stop-color="#EAE0D1"/>
+    </radialGradient>
+    <linearGradient id="sand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5EFE6"/><stop offset="100%" stop-color="#CBB9A1"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#1C1917" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#studioBg)"/>
+  <ellipse cx="400" cy="642" rx="195" ry="32" fill="#1C1917" fill-opacity="0.11"/>
+  <g filter="url(#drop)">
+    <rect x="240" y="568" width="320" height="58" rx="14" fill="#26221F"/>
+    <ellipse cx="400" cy="542" rx="148" ry="32" fill="#8C6239"/>
+    <!-- Sculpted Meditating Statue -->
+    <path d="M275 535 C270 480, 325 450, 355 435 L355 345 C355 305, 445 305, 445 345 L445 435 C475 450, 530 480, 525 535 Z" fill="url(#sand)" stroke="#BFA98E" stroke-width="2"/>
+    <circle cx="400" cy="272" r="52" fill="url(#sand)" stroke="#BFA98E" stroke-width="2"/>
+    <circle cx="400" cy="212" r="22" fill="#DFD1BE" stroke="#BFA98E" stroke-width="2"/>
+    <!-- Faceted Robe Folds -->
+    <path d="M355 355 Q400 400 445 355 M335 450 Q400 485 465 450" stroke="#8C6239" stroke-opacity="0.35" stroke-width="3"/>
+  </g>
+</svg>

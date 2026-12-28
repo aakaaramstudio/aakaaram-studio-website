@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="40%" r="68%">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#EAE0D1"/>
+    </radialGradient>
+    <linearGradient id="ivoryMat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#D9CCB9"/>
+    </linearGradient>
+    <linearGradient id="terraMat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DF754B"/>
+      <stop offset="100%" stop-color="#A84420"/>
+    </linearGradient>
+    <linearGradient id="bronzeMat" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#CCA06D"/>
+      <stop offset="55%" stop-color="#8C6239"/>
+      <stop offset="100%" stop-color="#583B1F"/>
+    </linearGradient>
+    <linearGradient id="charcoalMat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3C3633"/>
+      <stop offset="100%" stop-color="#191614"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#1C1917" flood-opacity="0.15"/>
+    </filter>
+    
+  </defs>
+  <rect width="800" height="800" fill="url(#studioBg)"/>
+  <ellipse cx="400" cy="650" rx="220" ry="34" fill="#1C1917" fill-opacity="0.11"/>
+  
+  <g filter="url(#drop)">
+    <rect x="245" y="555" width="310" height="58" rx="16" fill="#E6DAC9" stroke="#C9B9A3" stroke-width="2"/>
+    <rect x="378" y="255" width="44" height="305" rx="14" fill="url(#charcoalMat)"/>
+    <path d="M315 260 C315 218, 485 218, 485 260 L465 288 C435 272, 365 272, 335 288 Z" fill="url(#terraMat)"/>
+    <rect x="462" y="455" width="65" height="105" rx="12" fill="url(#bronzeMat)"/>
+    <circle cx="494" cy="452" r="32" fill="#FAF7F2" stroke="#26221F" stroke-width="6"/>
+  </g>
+
+</svg>

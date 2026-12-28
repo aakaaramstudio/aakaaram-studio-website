@@ -1,0 +1,43 @@
+# Root .htaccess for Hostinger public_html/
+Options -Indexes
+RewriteEngine On
+
+# Force HTTPS in production (uncomment after SSL is active on Hostinger)
+# RewriteCond %{HTTPS} !=on
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Block hidden files (.env, .git, .htaccess)
+RewriteRule (^|/)\. - [F,L]
+
+# Dynamic XML Sitemap
+RewriteRule ^sitemap\.xml$ api/seo/sitemap.php [L]
+
+# Social / Search crawler Open Graph tags for product & category pages
+RewriteCond %{HTTP_USER_AGENT} (WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Slackbot|TelegramBot|Pinterest|Discordbot) [NC]
+RewriteRule ^product/([^/]+)/?$ api/seo/og-renderer.php?type=product&slug=$1 [L,QSA]
+
+RewriteCond %{HTTP_USER_AGENT} (WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Slackbot|TelegramBot|Pinterest|Discordbot) [NC]
+RewriteRule ^categories/([^/]+)/?$ api/seo/og-renderer.php?type=category&slug=$1 [L,QSA]
+
+# Pass API requests straight through
+RewriteRule ^api(/.*)?$ - [L]
+
+# SPA Fallback for React Router
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]
+
+# Performance: Compression & Caching
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>

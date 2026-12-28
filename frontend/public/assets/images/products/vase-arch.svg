@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="40%" r="68%">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#EAE0D1"/>
+    </radialGradient>
+    <linearGradient id="ivoryMat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#D9CCB9"/>
+    </linearGradient>
+    <linearGradient id="terraMat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DF754B"/>
+      <stop offset="100%" stop-color="#A84420"/>
+    </linearGradient>
+    <linearGradient id="bronzeMat" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#CCA06D"/>
+      <stop offset="55%" stop-color="#8C6239"/>
+      <stop offset="100%" stop-color="#583B1F"/>
+    </linearGradient>
+    <linearGradient id="charcoalMat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3C3633"/>
+      <stop offset="100%" stop-color="#191614"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#1C1917" flood-opacity="0.15"/>
+    </filter>
+    
+  </defs>
+  <rect width="800" height="800" fill="url(#studioBg)"/>
+  <ellipse cx="400" cy="650" rx="220" ry="34" fill="#1C1917" fill-opacity="0.11"/>
+  
+  <g filter="url(#drop)">
+    <rect x="230" y="588" width="340" height="44" rx="14" fill="#E5D9C7" stroke="#C9B9A3" stroke-width="2"/>
+    <!-- Left Arch Vase -->
+    <path d="M245 588 L245 340 C245 215, 415 215, 415 340 L415 588 L355 588 L355 348 C355 295, 305 295, 305 348 L305 588 Z" fill="url(#ivoryMat)" stroke="#C8B9A5" stroke-width="2"/>
+    <!-- Overlapping Bronze Arch -->
+    <path d="M385 588 L385 375 C385 265, 545 265, 545 375 L545 588 L488 588 L488 380 C488 332, 442 332, 442 380 L442 588 Z" fill="url(#bronzeMat)"/>
+    <!-- Ribbed Horizontal Print Texture -->
+    <g stroke="#FAF7F2" stroke-opacity="0.22" stroke-width="2">
+      <line x1="252" y1="420" x2="300" y2="420"/><line x1="252" y1="450" x2="300" y2="450"/>
+      <line x1="252" y1="480" x2="300" y2="480"/><line x1="494" y1="440" x2="538" y2="440"/>
+      <line x1="494" y1="470" x2="538" y2="470"/><line x1="494" y1="500" x2="538" y2="500"/>
+    </g>
+    <!-- Eucalyptus Stem -->
+    <path d="M330 220 Q345 140 375 90" stroke="#4D6B4A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="342" cy="160" r="14" fill="#6F8C6A"/><circle cx="368" cy="128" r="13" fill="#7D9B78"/>
+  </g>
+
+</svg>
